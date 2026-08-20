@@ -1,0 +1,15 @@
+{
+  "name": "overdue_escalation",
+  "description": "Trigger: scheduled daily. Scans open requests past their SLA due date and escalates priority + flags them, mirroring a Power Automate recurrence trigger with an approval-aging check.",
+  "conditions": [
+    { "field": "days_overdue", "op": "greater_than", "value": 0 },
+    { "field": "priority", "op": "not_equals", "value": "Critical" }
+  ],
+  "actions": [
+    { "type": "escalate_priority", "to": "Critical" },
+    {
+      "type": "notify",
+      "message_template": "SLA breach: '{title}' is overdue, escalated to Critical and reassigned owner {assigned_owner} notified."
+    }
+  ]
+}

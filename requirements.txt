@@ -1,0 +1,6 @@
+# Core pipeline (data/seed_data.py, automation/, reporting/) uses only the
+# Python standard library — no install required.
+#
+# Optional: enables real Claude API calls in ai_agent/insight_agent.py.
+# Without it, the AI digest falls back to a deterministic narrative generator.
+anthropic>=0.40.0

@@ -1,0 +1,8 @@
+{
+  "name": "weekly_digest",
+  "description": "Trigger: scheduled weekly (Monday 7am). Computes current KPIs and calls the AI insight agent to generate an executive narrative, then logs it -- the automation equivalent of a Power Automate flow that refreshes a Power BI dataset and posts a Copilot-generated summary to Teams.",
+  "conditions": [],
+  "actions": [
+    { "type": "notify", "message_template": "Weekly ops digest generation triggered." }
+  ]
+}

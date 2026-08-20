@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/ops.db
+reporting/dashboard.html
+.env

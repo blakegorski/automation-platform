@@ -1,0 +1,14 @@
+{
+  "name": "intake_routing",
+  "description": "Trigger: new intake request submitted. Auto-assigns an owner and moves the record to Triaged, the way a Power Automate flow would react to a new SharePoint list item.",
+  "conditions": [
+    { "field": "status", "op": "equals", "value": "New" }
+  ],
+  "actions": [
+    { "type": "assign_owner" },
+    {
+      "type": "notify",
+      "message_template": "New {category} request '{title}' (priority: {priority}) triaged and routed."
+    }
+  ]
+}
